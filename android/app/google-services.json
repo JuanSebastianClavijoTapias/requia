@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669202833063",
+    "project_id": "requia-b3220",
+    "storage_bucket": "requia-b3220.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669202833063:android:84dccb090863277f85c582",
+        "android_client_info": {
+          "package_name": "com.example.reqai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2G-0bTC-Pcnhpdq7xoi7_jsP_L_yOMTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
